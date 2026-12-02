@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+deploy/airline.env
+consumer-checkpoint.json
+report-demo-*
+.env

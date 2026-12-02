@@ -1,0 +1,6 @@
+assumptions: "Estimates with us-east-1 list prices from memory, verify before submitting. 5000 searches/day, 200 reservations/day, stream and EC2 exist only about 100 hours per month while testing, about 1 GB in S3, about 5 GB scanned in Athena per month."
+line_items:
+  - {service: "Kinesis", detail: "1 provisioned shard, about 100 h/month, only while testing", monthly_usd: 1.6}
+  - {service: "EC2", detail: "t3.small backend, about 100 h/month, only while testing", monthly_usd: 2.1}
+  - {service: "S3", detail: "about 1 GB of raw events and Parquet, requests included", monthly_usd: 0.1}
+  - {service: "Athena", detail: "about 5 GB scanned per month plus refresh queries", monthly_usd: 0.1}

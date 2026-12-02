@@ -1,0 +1,13 @@
+[Unit]
+Description=Airline Parcial 3 backend
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/parcial3-airline
+EnvironmentFile=/home/ubuntu/parcial3-airline/deploy/airline.env
+ExecStart=/home/ubuntu/parcial3-airline/.venv/bin/python -m backend.app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

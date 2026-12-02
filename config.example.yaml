@@ -1,0 +1,16 @@
+# Copy to config.yaml. No credentials here: the harness uses the normal AWS credentials of the machine.
+team_id: "team01"
+seed: 417                # REPLACE with the 3-digit seed assigned to your team
+
+backend:
+  base_url: "http://localhost:8000"   # when the harness runs on the EC2 itself; otherwise http://PUBLIC-IP:8000
+
+aws:
+  region: us-east-1
+  kinesis_stream: airline-events
+  raw_events_uri: "s3://airline-p3-217963546477/raw/events/"
+  athena_workgroup: airline-wg
+  athena_database: airline_star
+  athena_output: "s3://airline-p3-217963546477/athena-results/"
+
+cost_projection_file: cost_projection.yaml

@@ -44,3 +44,7 @@ Lesson learned: the Athena workgroup must have `EnforceWorkGroupConfiguration=fa
 ## Cleanup
 
 The Kinesis stream bills per hour. When finished, run `bash scripts/delete_stream.sh`, stop or terminate the EC2 instance and, if needed, empty the S3 bucket.
+
+## Frontend
+
+Static client and manager pages in `frontend/` (reused from Parcial 2) are served by the API at `/` and `/manager`.
